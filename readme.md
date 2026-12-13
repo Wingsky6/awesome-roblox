@@ -36,7 +36,7 @@ Handy frameworks and libraries to build your Roblox games on top of!
 ## Tools
 
 Tools to augument your game development experience
-
+- [Roblox Shortcut Creator](https://github.com/Yuvald12321/roblox_shortcut_creator)
 - [Roblox Studio Tools](https://github.com/Roblox/Studio-Tools)
 - [Rojo](https://github.com/LPGhatguy/rojo)
 - [Pixel Terrain](https://github.com/rynstwrt/Pixel-Terrain)
